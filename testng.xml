@@ -1,0 +1,30 @@
+<suite name="OrangeHRM Suite">
+
+    <listeners>
+        <listener class-name="orangehrm.listener.TestListener"/>
+    </listeners>
+
+   
+    
+    <test name="Chrome Test">
+        <parameter name="browser" value="chrome" />
+        <classes>
+            <class name="orangehrm.pagestest.LoginPageTest" />
+        </classes>
+    </test>
+
+    <test name="firefox-test">
+        <parameter name="browser" value="firefox" />
+        <classes>
+            <class name="orangehrm.pagestest.LoginPageTest" />
+        </classes>
+    </test>
+
+    <test name="Edge-test">
+        <parameter name="browser" value="edge" />
+        <classes>
+            <class name="orangehrm.pagestest.LoginPageTest" />
+        </classes>
+    </test>
+
+</suite>

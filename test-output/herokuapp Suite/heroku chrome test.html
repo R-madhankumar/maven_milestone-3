@@ -1,0 +1,353 @@
+<html>
+<head>
+<title>TestNG:  heroku chrome test</title>
+<link href="../testng.css" rel="stylesheet" type="text/css" />
+<link href="../my-testng.css" rel="stylesheet" type="text/css" />
+
+<style type="text/css">
+.log { display: none;} 
+.stack-trace { display: none;} 
+</style>
+<script type="text/javascript">
+<!--
+function flip(e) {
+  current = e.style.display;
+  if (current == 'block') {
+    e.style.display = 'none';
+    return 0;
+  }
+  else {
+    e.style.display = 'block';
+    return 1;
+  }
+}
+
+function toggleBox(szDivId, elem, msg1, msg2)
+{
+  var res = -1;  if (document.getElementById) {
+    res = flip(document.getElementById(szDivId));
+  }
+  else if (document.all) {
+    // this is the way old msie versions work
+    res = flip(document.all[szDivId]);
+  }
+  if(elem) {
+    if(res == 0) elem.innerHTML = msg1; else elem.innerHTML = msg2;
+  }
+
+}
+
+function toggleAllBoxes() {
+  if (document.getElementsByTagName) {
+    d = document.getElementsByTagName('div');
+    for (i = 0; i < d.length; i++) {
+      if (d[i].className == 'log') {
+        flip(d[i]);
+      }
+    }
+  }
+}
+
+// -->
+</script>
+
+</head>
+<body>
+<h2 align='center'>heroku chrome test</h2><table border='1' align="center">
+<tr>
+<td>Tests passed/Failed/Skipped:</td><td>19/0/0</td>
+</tr><tr>
+<td>Started on:</td><td>Tue Jan 27 15:18:16 IST 2026</td>
+</tr>
+<tr><td>Total time:</td><td>223 seconds (223794 ms)</td>
+</tr><tr>
+<td>Included groups:</td><td></td>
+</tr><tr>
+<td>Excluded groups:</td><td></td>
+</tr>
+</table><p/>
+<small><i>(Hover the method name to see the test class name)</i></small><p/>
+<table width='100%' border='1' class='invocation-passed'>
+<tr><td colspan='4' align='center'><b>PASSED TESTS</b></td></tr>
+<tr><td><b>Test method</b></td>
+<td><b>Attribute(s)</b></td>
+<td width="30%"><b>Exception</b></td>
+<td width="10%"><b>Time (seconds)</b></td>
+<td><b>Instance</b></td>
+</tr>
+<tr>
+<td title='herokuapp.pagestest.FT04_BrokenImageTest.verifyBrokenImages()'><b>verifyBrokenImages</b><br>Test class: herokuapp.pagestest.FT04_BrokenImageTest<br/>
+<a href="#Output-871115788" onClick='toggleBox("Output-871115788", this, "Show output", "Hide output");'>Show output</a>
+
+<a href="#Output-871115788" onClick="toggleAllBoxes();">Show all outputs</a>
+<div class='log' id="Output-871115788">
+Initialization of Broken Image Test<br/>
+Checking the Broken state of the images<br/>
+Checking the Broken state of the images<br/>
+Test PASSED<br/>
+</div>
+</td>
+<td></td>
+<td>1</td>
+<td>herokuapp.pagestest.FT04_BrokenImageTest@fd8294b</td></tr>
+<tr>
+<td title='herokuapp.pagestest.FT04_BrokenImageTest.verifyPageLoadsUnder3Seconds()'><b>verifyPageLoadsUnder3Seconds</b><br>Test class: herokuapp.pagestest.FT04_BrokenImageTest<br/>
+<a href="#Output-1387948122" onClick='toggleBox("Output-1387948122", this, "Show output", "Hide output");'>Show output</a>
+
+<a href="#Output-1387948122" onClick="toggleAllBoxes();">Show all outputs</a>
+<div class='log' id="Output-1387948122">
+Initializing PerformancePage<br/>
+Test PASSED<br/>
+</div>
+</td>
+<td></td>
+<td>0</td>
+<td>herokuapp.pagestest.FT04_BrokenImageTest@fd8294b</td></tr>
+<tr>
+<td title='herokuapp.pagestest.FT09_DynamicControlTest.verifyDynamicControls()'><b>verifyDynamicControls</b><br>Test class: herokuapp.pagestest.FT09_DynamicControlTest<br/>
+<a href="#Output-935886796" onClick='toggleBox("Output-935886796", this, "Show output", "Hide output");'>Show output</a>
+
+<a href="#Output-935886796" onClick="toggleAllBoxes();">Show all outputs</a>
+<div class='log' id="Output-935886796">
+Initialization of Dynamic Control Page<br/>
+Started click on remove button<br/>
+Started click on add button<br/>
+Start clicking on Enabled Button<br/>
+Start clicking on Diabled button<br/>
+Test PASSED<br/>
+</div>
+</td>
+<td></td>
+<td>21</td>
+<td>herokuapp.pagestest.FT09_DynamicControlTest@6f8f9349</td></tr>
+<tr>
+<td title='herokuapp.pagestest.FT01_ABTestingTest.verifyPageLoadsUnder3Seconds()'><b>verifyPageLoadsUnder3Seconds</b><br>Test class: herokuapp.pagestest.FT01_ABTestingTest<br/>
+<a href="#Output-1431064234" onClick='toggleBox("Output-1431064234", this, "Show output", "Hide output");'>Show output</a>
+
+<a href="#Output-1431064234" onClick="toggleAllBoxes();">Show all outputs</a>
+<div class='log' id="Output-1431064234">
+Initializing PerformancePage<br/>
+Test PASSED<br/>
+</div>
+</td>
+<td></td>
+<td>0</td>
+<td>herokuapp.pagestest.FT01_ABTestingTest@3b77a04f</td></tr>
+<tr>
+<td title='herokuapp.pagestest.FT03_BasicAuthTest.verifyBasicAuth()'><b>verifyBasicAuth</b><br>Test class: herokuapp.pagestest.FT03_BasicAuthTest<br>Parameters: wrong, admin, false<br/>
+<a href="#Output-1603114855" onClick='toggleBox("Output-1603114855", this, "Show output", "Hide output");'>Show output</a>
+
+<a href="#Output-1603114855" onClick="toggleAllBoxes();">Show all outputs</a>
+<div class='log' id="Output-1603114855">
+Initializing Basic auth<br/>
+Navigating with Basic Auth credentials<br/>
+Test PASSED<br/>
+</div>
+</td>
+<td></td>
+<td>1</td>
+<td>herokuapp.pagestest.FT03_BasicAuthTest@662f5666</td></tr>
+<tr>
+<td title='herokuapp.pagestest.FT05_CheckBoxTest.verifyCheckBoxes()'><b>verifyCheckBoxes</b><br>Test class: herokuapp.pagestest.FT05_CheckBoxTest<br/>
+<a href="#Output-471835796" onClick='toggleBox("Output-471835796", this, "Show output", "Hide output");'>Show output</a>
+
+<a href="#Output-471835796" onClick="toggleAllBoxes();">Show all outputs</a>
+<div class='log' id="Output-471835796">
+Initialization of CheckBox Method<br/>
+Selecting checkBox at index : 0<br/>
+CheckBox is selected at Index: 0<br/>
+Test PASSED<br/>
+</div>
+</td>
+<td></td>
+<td>0</td>
+<td>herokuapp.pagestest.FT05_CheckBoxTest@5974109</td></tr>
+<tr>
+<td title='herokuapp.pagestest.FT03_BasicAuthTest.verifyBasicAuth()'><b>verifyBasicAuth</b><br>Test class: herokuapp.pagestest.FT03_BasicAuthTest<br>Parameters: user, pass, false<br/>
+<a href="#Output-1654555154" onClick='toggleBox("Output-1654555154", this, "Show output", "Hide output");'>Show output</a>
+
+<a href="#Output-1654555154" onClick="toggleAllBoxes();">Show all outputs</a>
+<div class='log' id="Output-1654555154">
+Initializing Basic auth<br/>
+Navigating with Basic Auth credentials<br/>
+Test PASSED<br/>
+</div>
+</td>
+<td></td>
+<td>1</td>
+<td>herokuapp.pagestest.FT03_BasicAuthTest@662f5666</td></tr>
+<tr>
+<td title='herokuapp.pagestest.FT05_CheckBoxTest.verifyPageLoadsUnder3Seconds()'><b>verifyPageLoadsUnder3Seconds</b><br>Test class: herokuapp.pagestest.FT05_CheckBoxTest<br/>
+<a href="#Output-1331441841" onClick='toggleBox("Output-1331441841", this, "Show output", "Hide output");'>Show output</a>
+
+<a href="#Output-1331441841" onClick="toggleAllBoxes();">Show all outputs</a>
+<div class='log' id="Output-1331441841">
+Initializing PerformancePage<br/>
+Test PASSED<br/>
+</div>
+</td>
+<td></td>
+<td>0</td>
+<td>herokuapp.pagestest.FT05_CheckBoxTest@5974109</td></tr>
+<tr>
+<td title='herokuapp.pagestest.FT02_AddRemoveTest.verifyPageLoadsUnder3Seconds()'><b>verifyPageLoadsUnder3Seconds</b><br>Test class: herokuapp.pagestest.FT02_AddRemoveTest<br/>
+<a href="#Output-943472307" onClick='toggleBox("Output-943472307", this, "Show output", "Hide output");'>Show output</a>
+
+<a href="#Output-943472307" onClick="toggleAllBoxes();">Show all outputs</a>
+<div class='log' id="Output-943472307">
+Initializing PerformancePage<br/>
+Test PASSED<br/>
+</div>
+</td>
+<td></td>
+<td>0</td>
+<td>herokuapp.pagestest.FT02_AddRemoveTest@60dce7ea</td></tr>
+<tr>
+<td title='herokuapp.pagestest.FT03_BasicAuthTest.verifyBasicAuth()'><b>verifyBasicAuth</b><br>Test class: herokuapp.pagestest.FT03_BasicAuthTest<br>Parameters: admin, admin, true<br/>
+<a href="#Output-2133359512" onClick='toggleBox("Output-2133359512", this, "Show output", "Hide output");'>Show output</a>
+
+<a href="#Output-2133359512" onClick="toggleAllBoxes();">Show all outputs</a>
+<div class='log' id="Output-2133359512">
+Initializing Basic auth<br/>
+Navigating with Basic Auth credentials<br/>
+Validating success message<br/>
+Test PASSED<br/>
+</div>
+</td>
+<td></td>
+<td>1</td>
+<td>herokuapp.pagestest.FT03_BasicAuthTest@662f5666</td></tr>
+<tr>
+<td title='herokuapp.pagestest.FT10_DynamicLoadingTest.verifyDynamicLoadingFlow()'><b>verifyDynamicLoadingFlow</b><br>Test class: herokuapp.pagestest.FT10_DynamicLoadingTest<br/>
+<a href="#Output-725617616" onClick='toggleBox("Output-725617616", this, "Show output", "Hide output");'>Show output</a>
+
+<a href="#Output-725617616" onClick="toggleAllBoxes();">Show all outputs</a>
+<div class='log' id="Output-725617616">
+Initializing DynamicLoadingPage<br/>
+Clicking Start button<br/>
+Waiting for loading to finish<br/>
+Waiting for finish text<br/>
+Test PASSED<br/>
+</div>
+</td>
+<td></td>
+<td>7</td>
+<td>herokuapp.pagestest.FT10_DynamicLoadingTest@75c9e76b</td></tr>
+<tr>
+<td title='herokuapp.pagestest.FT03_BasicAuthTest.verifyPageLoadsUnder3Seconds()'><b>verifyPageLoadsUnder3Seconds</b><br>Test class: herokuapp.pagestest.FT03_BasicAuthTest<br/>
+<a href="#Output-388115473" onClick='toggleBox("Output-388115473", this, "Show output", "Hide output");'>Show output</a>
+
+<a href="#Output-388115473" onClick="toggleAllBoxes();">Show all outputs</a>
+<div class='log' id="Output-388115473">
+Initializing PerformancePage<br/>
+Test PASSED<br/>
+</div>
+</td>
+<td></td>
+<td>0</td>
+<td>herokuapp.pagestest.FT03_BasicAuthTest@662f5666</td></tr>
+<tr>
+<td title='herokuapp.pagestest.FT06_ContextMenuTest.verifyContextMenuAlert()'><b>verifyContextMenuAlert</b><br>Test class: herokuapp.pagestest.FT06_ContextMenuTest<br/>
+<a href="#Output-453903131" onClick='toggleBox("Output-453903131", this, "Show output", "Hide output");'>Show output</a>
+
+<a href="#Output-453903131" onClick="toggleAllBoxes();">Show all outputs</a>
+<div class='log' id="Output-453903131">
+Initialization of the ContextMenuPage<br/>
+Performing right click on the contextMenu<br/>
+Started Handling the alert text<br/>
+Test PASSED<br/>
+</div>
+</td>
+<td></td>
+<td>0</td>
+<td>herokuapp.pagestest.FT06_ContextMenuTest@27305e6</td></tr>
+<tr>
+<td title='herokuapp.pagestest.FT07_DragDropTest.verifyDragAndDrop()'><b>verifyDragAndDrop</b><br>Test class: herokuapp.pagestest.FT07_DragDropTest<br/>
+<a href="#Output-1910326820" onClick='toggleBox("Output-1910326820", this, "Show output", "Hide output");'>Show output</a>
+
+<a href="#Output-1910326820" onClick="toggleAllBoxes();">Show all outputs</a>
+<div class='log' id="Output-1910326820">
+Initializing DragDropPage<br/>
+Performing Drag and Drop A to B<br/>
+Test PASSED<br/>
+</div>
+</td>
+<td></td>
+<td>1</td>
+<td>herokuapp.pagestest.FT07_DragDropTest@1ef3efa8</td></tr>
+<tr>
+<td title='herokuapp.pagestest.FT08_DropDownTest.verifyDropDown()'><b>verifyDropDown</b><br>Test class: herokuapp.pagestest.FT08_DropDownTest<br/>
+<a href="#Output-748466085" onClick='toggleBox("Output-748466085", this, "Show output", "Hide output");'>Show output</a>
+
+<a href="#Output-748466085" onClick="toggleAllBoxes();">Show all outputs</a>
+<div class='log' id="Output-748466085">
+Initialization of Drop-Down Page<br/>
+Selecting the option from drop down<br/>
+Selecting the option from drop down<br/>
+Test PASSED<br/>
+</div>
+</td>
+<td></td>
+<td>2</td>
+<td>herokuapp.pagestest.FT08_DropDownTest@502f1f4c</td></tr>
+<tr>
+<td title='herokuapp.pagestest.FT02_AddRemoveTest.verifyAddRemoveTest()'><b>verifyAddRemoveTest</b><br>Test class: herokuapp.pagestest.FT02_AddRemoveTest<br/>
+<a href="#Output-2107105388" onClick='toggleBox("Output-2107105388", this, "Show output", "Hide output");'>Show output</a>
+
+<a href="#Output-2107105388" onClick="toggleAllBoxes();">Show all outputs</a>
+<div class='log' id="Output-2107105388">
+Initializing Add Remove Page<br/>
+Initialization of Add Button<br/>
+Initialization of Add Button<br/>
+Initialization of Add Button<br/>
+Deleting all delete Button<br/>
+Test PASSED<br/>
+</div>
+</td>
+<td></td>
+<td>8</td>
+<td>herokuapp.pagestest.FT02_AddRemoveTest@60dce7ea</td></tr>
+<tr>
+<td title='herokuapp.pagestest.FT03_BasicAuthTest.verifyBasicAuth()'><b>verifyBasicAuth</b><br>Test class: herokuapp.pagestest.FT03_BasicAuthTest<br>Parameters: admin, wrong, false<br/>
+<a href="#Output-1600206621" onClick='toggleBox("Output-1600206621", this, "Show output", "Hide output");'>Show output</a>
+
+<a href="#Output-1600206621" onClick="toggleAllBoxes();">Show all outputs</a>
+<div class='log' id="Output-1600206621">
+Initializing Basic auth<br/>
+Navigating with Basic Auth credentials<br/>
+Test PASSED<br/>
+</div>
+</td>
+<td></td>
+<td>2</td>
+<td>herokuapp.pagestest.FT03_BasicAuthTest@662f5666</td></tr>
+<tr>
+<td title='herokuapp.pagestest.FT08_DropDownTest.verifyPageLoadsUnder3Seconds()'><b>verifyPageLoadsUnder3Seconds</b><br>Test class: herokuapp.pagestest.FT08_DropDownTest<br/>
+<a href="#Output-1192854820" onClick='toggleBox("Output-1192854820", this, "Show output", "Hide output");'>Show output</a>
+
+<a href="#Output-1192854820" onClick="toggleAllBoxes();">Show all outputs</a>
+<div class='log' id="Output-1192854820">
+Initializing PerformancePage<br/>
+Test PASSED<br/>
+</div>
+</td>
+<td></td>
+<td>0</td>
+<td>herokuapp.pagestest.FT08_DropDownTest@502f1f4c</td></tr>
+<tr>
+<td title='herokuapp.pagestest.FT01_ABTestingTest.verifyHeadingText()'><b>verifyHeadingText</b><br>Test class: herokuapp.pagestest.FT01_ABTestingTest<br/>
+<a href="#Output-1484119658" onClick='toggleBox("Output-1484119658", this, "Show output", "Hide output");'>Show output</a>
+
+<a href="#Output-1484119658" onClick="toggleAllBoxes();">Show all outputs</a>
+<div class='log' id="Output-1484119658">
+Initializing ABtesting<br/>
+fetching heading text for abtesting<br/>
+Test PASSED<br/>
+</div>
+</td>
+<td></td>
+<td>0</td>
+<td>herokuapp.pagestest.FT01_ABTestingTest@3b77a04f</td></tr>
+</table><p>
+</body>
+</html>

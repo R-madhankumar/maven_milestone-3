@@ -1,0 +1,527 @@
+2026-01-15 02:05:29 INFO  [ABTestingPage] - Heading Text: A/B Test Variation 1
+2026-01-15 02:06:48 INFO  [ABTestingPage] - Heading Text: A/B Test Control
+2026-01-15 02:16:12 INFO  [ABTestingPage] - Heading Text: A/B Test Variation 1
+2026-01-15 02:16:17 INFO  [AddRemovePage] - Add button clicked
+2026-01-15 02:35:52 INFO  [ABTestingPage] - Heading Text: A/B Test Variation 1
+2026-01-15 02:35:58 INFO  [AddRemovePage] - Add button clicked
+2026-01-15 02:35:58 INFO  [AddRemovePage] - Add button clicked
+2026-01-15 02:35:58 INFO  [AddRemovePage] - Add button clicked
+2026-01-15 03:02:49 INFO  [ABTestingPage] - Heading Text: A/B Test Variation 1
+2026-01-15 03:02:55 INFO  [AddRemovePage] - Add button clicked
+2026-01-15 03:02:55 INFO  [AddRemovePage] - Add button clicked
+2026-01-15 03:02:55 INFO  [AddRemovePage] - Add button clicked
+2026-01-15 11:09:39 INFO  [ABTestingPage] - Heading Text: A/B Test Control
+2026-01-15 11:09:44 INFO  [AddRemovePage] - Add button clicked
+2026-01-15 11:09:45 INFO  [AddRemovePage] - Add button clicked
+2026-01-15 11:09:45 INFO  [AddRemovePage] - Add button clicked
+2026-01-15 12:20:30 INFO  [ABTestingPage] - Heading Text: A/B Test Variation 1
+2026-01-15 12:20:36 INFO  [AddRemovePage] - Add button clicked
+2026-01-15 12:20:36 INFO  [AddRemovePage] - Add button clicked
+2026-01-15 12:20:36 INFO  [AddRemovePage] - Add button clicked
+2026-01-15 12:20:36 INFO  [AddRemovePage] - One delete button removed
+2026-01-15 12:20:36 INFO  [AddRemovePage] - One delete button removed
+2026-01-15 12:20:36 INFO  [AddRemovePage] - One delete button removed
+2026-01-15 12:26:44 INFO  [ABTestingPage] - Heading Text: A/B Test Control
+2026-01-15 12:26:48 INFO  [AddRemovePage] - Add button clicked
+2026-01-15 12:26:48 INFO  [AddRemovePage] - Add button clicked
+2026-01-15 12:26:48 INFO  [AddRemovePage] - Add button clicked
+2026-01-15 12:26:48 INFO  [AddRemovePage] - One delete button removed
+2026-01-15 12:26:48 INFO  [AddRemovePage] - One delete button removed
+2026-01-15 12:26:49 INFO  [AddRemovePage] - One delete button removed
+2026-01-15 12:33:18 INFO  [ABTestingPage] - Heading Text: A/B Test Variation 1
+2026-01-15 12:33:24 INFO  [AddRemovePage] - Add button clicked
+2026-01-15 12:33:24 INFO  [AddRemovePage] - Add button clicked
+2026-01-15 12:33:24 INFO  [AddRemovePage] - Add button clicked
+2026-01-15 12:33:24 INFO  [AddRemovePage] - One delete button removed
+2026-01-15 12:33:24 INFO  [AddRemovePage] - One delete button removed
+2026-01-15 12:33:24 INFO  [AddRemovePage] - One delete button removed
+2026-01-15 14:34:13 INFO  [ABTestingPage] - Heading Text: A/B Test Control
+2026-01-15 14:34:20 INFO  [AddRemovePage] - Add button clicked
+2026-01-15 14:34:20 INFO  [AddRemovePage] - Add button clicked
+2026-01-15 14:34:20 INFO  [AddRemovePage] - Add button clicked
+2026-01-15 14:34:21 INFO  [AddRemovePage] - One delete button removed
+2026-01-15 14:34:21 INFO  [AddRemovePage] - One delete button removed
+2026-01-15 14:34:21 INFO  [AddRemovePage] - One delete button removed
+2026-01-15 14:34:35 INFO  [BasicAuthPage] - Navigated with: admin/admin
+2026-01-15 14:34:43 INFO  [BasicAuthPage] - Navigated with: wrong/admin
+2026-01-15 14:34:51 INFO  [BasicAuthPage] - Navigated with: admin/wrong
+2026-01-15 14:35:00 INFO  [BasicAuthPage] - Navigated with: user/pass
+2026-01-15 14:36:45 INFO  [ABTestingPage] - Heading Text: A/B Test Variation 1
+2026-01-15 14:36:53 INFO  [AddRemovePage] - Add button clicked
+2026-01-15 14:36:53 INFO  [AddRemovePage] - Add button clicked
+2026-01-15 14:36:53 INFO  [AddRemovePage] - Add button clicked
+2026-01-15 14:36:53 INFO  [AddRemovePage] - One delete button removed
+2026-01-15 14:36:54 INFO  [AddRemovePage] - One delete button removed
+2026-01-15 14:36:54 INFO  [AddRemovePage] - One delete button removed
+2026-01-15 14:37:07 INFO  [BasicAuthPage] - Navigated with: admin/admin
+2026-01-15 14:55:13 INFO  [ABTestingPage] - Heading Text: A/B Test Variation 1
+2026-01-15 14:55:20 INFO  [AddRemovePage] - Add button clicked
+2026-01-15 14:55:20 INFO  [AddRemovePage] - Add button clicked
+2026-01-15 14:55:20 INFO  [AddRemovePage] - Add button clicked
+2026-01-15 14:55:20 INFO  [AddRemovePage] - One delete button removed
+2026-01-15 14:55:20 INFO  [AddRemovePage] - One delete button removed
+2026-01-15 14:55:21 INFO  [AddRemovePage] - One delete button removed
+2026-01-15 14:55:37 INFO  [BasicAuthPage] - Navigated with: admin/admin
+2026-01-15 14:55:44 INFO  [BasicAuthPage] - Navigated with: wrong/admin
+2026-01-15 14:55:54 INFO  [BasicAuthPage] - Navigated with: admin/wrong
+2026-01-15 14:56:03 INFO  [BasicAuthPage] - Navigated with: user/pass
+2026-01-15 15:49:09 INFO  [ABTestingPage] - Heading Text: A/B Test Variation 1
+2026-01-15 15:49:15 INFO  [AddRemovePage] - Add button clicked
+2026-01-15 15:49:15 INFO  [AddRemovePage] - Add button clicked
+2026-01-15 15:49:15 INFO  [AddRemovePage] - Add button clicked
+2026-01-15 15:49:16 INFO  [AddRemovePage] - One delete button removed
+2026-01-15 15:49:16 INFO  [AddRemovePage] - One delete button removed
+2026-01-15 15:49:16 INFO  [AddRemovePage] - One delete button removed
+2026-01-15 15:49:29 INFO  [BasicAuthPage] - Navigated with: admin/admin
+2026-01-15 15:49:35 INFO  [BasicAuthPage] - Navigated with: wrong/admin
+2026-01-15 15:49:41 INFO  [BasicAuthPage] - Navigated with: admin/wrong
+2026-01-15 15:49:47 INFO  [BasicAuthPage] - Navigated with: user/pass
+2026-01-15 15:49:53 ERROR [BrokenImagePage] - Broken image foundhttps://the-internet.herokuapp.com/asdf.jpg
+2026-01-15 15:49:53 ERROR [BrokenImagePage] - Broken image foundhttps://the-internet.herokuapp.com/asdf.jpg
+2026-01-15 17:05:54 INFO  [CheckBoxPage] - checkbox selected
+2026-01-15 18:02:59 INFO  [ContextMenuPage] - Right click Performed
+2026-01-15 18:02:59 INFO  [ContextMenuPage] - Message Received: 
+2026-01-15 18:04:26 INFO  [ContextMenuPage] - Right click Performed
+2026-01-15 18:04:26 INFO  [ContextMenuPage] - Message Received: You selected a context menu
+2026-01-15 18:06:16 INFO  [ABTestingPage] - Heading Text: A/B Test Control
+2026-01-15 18:06:23 INFO  [AddRemovePage] - Add button clicked
+2026-01-15 18:06:23 INFO  [AddRemovePage] - Add button clicked
+2026-01-15 18:06:23 INFO  [AddRemovePage] - Add button clicked
+2026-01-15 18:06:24 INFO  [AddRemovePage] - One delete button removed
+2026-01-15 18:06:24 INFO  [AddRemovePage] - One delete button removed
+2026-01-15 18:06:24 INFO  [AddRemovePage] - One delete button removed
+2026-01-15 18:06:49 INFO  [BasicAuthPage] - Navigated with: admin/admin
+2026-01-15 18:06:56 INFO  [BasicAuthPage] - Navigated with: wrong/admin
+2026-01-15 18:07:04 INFO  [BasicAuthPage] - Navigated with: admin/wrong
+2026-01-15 18:07:10 INFO  [BasicAuthPage] - Navigated with: user/pass
+2026-01-15 18:07:17 ERROR [BrokenImagePage] - Broken image foundhttps://the-internet.herokuapp.com/asdf.jpg
+2026-01-15 18:07:17 ERROR [BrokenImagePage] - Broken image foundhttps://the-internet.herokuapp.com/asdf.jpg
+2026-01-15 18:07:31 INFO  [ContextMenuPage] - Right click Performed
+2026-01-15 18:07:31 INFO  [ContextMenuPage] - Message Received: You selected a context menu
+2026-01-15 18:19:31 INFO  [ABTestingPage] - Heading Text: A/B Test Variation 1
+2026-01-15 18:19:38 INFO  [AddRemovePage] - Add button clicked
+2026-01-15 18:19:38 INFO  [AddRemovePage] - Add button clicked
+2026-01-15 18:19:38 INFO  [AddRemovePage] - Add button clicked
+2026-01-15 18:19:38 INFO  [AddRemovePage] - One delete button removed
+2026-01-15 18:19:39 INFO  [AddRemovePage] - One delete button removed
+2026-01-15 18:19:39 INFO  [AddRemovePage] - One delete button removed
+2026-01-15 18:19:52 INFO  [BasicAuthPage] - Navigated with: admin/admin
+2026-01-15 18:19:59 INFO  [BasicAuthPage] - Navigated with: wrong/admin
+2026-01-15 18:20:06 INFO  [BasicAuthPage] - Navigated with: admin/wrong
+2026-01-15 18:20:14 INFO  [BasicAuthPage] - Navigated with: user/pass
+2026-01-15 18:20:22 ERROR [BrokenImagePage] - Broken image foundhttps://the-internet.herokuapp.com/asdf.jpg
+2026-01-15 18:20:22 ERROR [BrokenImagePage] - Broken image foundhttps://the-internet.herokuapp.com/asdf.jpg
+2026-01-15 18:20:30 INFO  [CheckBoxPage] - checkbox selected
+2026-01-15 18:20:44 INFO  [ContextMenuPage] - Right click Performed
+2026-01-15 18:20:44 INFO  [ContextMenuPage] - Message Received: You selected a context menu
+2026-01-16 17:03:02 INFO  [DropDownPage] - Selected: Option 1
+2026-01-16 17:03:03 INFO  [DropDownPage] - current selected option: Option 1
+2026-01-16 17:03:03 INFO  [DropDownPage] - Selected: Option 2
+2026-01-16 17:03:03 INFO  [DropDownPage] - current selected option: Option 2
+2026-01-16 23:24:41 INFO  [DynamicControlPage] - Remove button is clicked
+2026-01-16 23:27:26 INFO  [DynamicControlPage] - Remove button is clicked
+2026-01-16 23:29:13 INFO  [DynamicControlPage] - Remove button is clicked
+2026-01-16 23:43:42 INFO  [DynamicControlPage] - Remove button is clicked
+2026-01-16 23:46:13 INFO  [DynamicControlPage] - Remove button is clicked
+2026-01-16 23:47:07 INFO  [DynamicControlPage] - Remove button is clicked
+2026-01-17 00:33:59 INFO  [DynamicControlPage] - Remove button is clicked
+2026-01-17 00:34:23 INFO  [DynamicControlPage] - Add button is clicked
+2026-01-17 00:52:19 INFO  [DynamicControlPage] - Remove button is clicked
+2026-01-17 00:52:28 INFO  [DynamicControlPage] - Add button is clicked
+2026-01-17 00:55:21 INFO  [DynamicControlPage] - Remove button is clicked
+2026-01-17 00:55:31 INFO  [DynamicControlPage] - Add button is clicked
+2026-01-17 01:02:37 INFO  [DynamicControlPage] - Remove button is clicked
+2026-01-17 01:02:46 INFO  [DynamicControlPage] - Add button is clicked
+2026-01-17 01:02:49 INFO  [DynamicControlPage] - Clicked on Enabled button
+2026-01-17 01:02:53 INFO  [DynamicControlPage] - Clicked on Disabled Button
+2026-01-17 15:25:30 INFO  [DynamicLoadingPage] - Start button clicked
+2026-01-17 15:25:35 INFO  [DynamicLoadingPage] - 'Hello World!' text is visible
+2026-01-17 16:08:21 INFO  [EntryAdPage] - Modal popup is visible
+2026-01-17 16:08:21 INFO  [EntryAdPage] - Modal popup closed
+2026-01-17 16:38:45 INFO  [EntryAdPage] - Modal popup is visible
+2026-01-17 16:38:46 INFO  [EntryAdPage] - Modal popup closed
+2026-01-17 19:11:56 INFO  [ABTestingPage] - Heading Text: A/B Test Control
+2026-01-17 19:12:05 INFO  [AddRemovePage] - Add button clicked
+2026-01-17 19:12:05 INFO  [AddRemovePage] - Add button clicked
+2026-01-17 19:12:05 INFO  [AddRemovePage] - Add button clicked
+2026-01-17 19:12:05 INFO  [AddRemovePage] - One delete button removed
+2026-01-17 19:12:05 INFO  [AddRemovePage] - One delete button removed
+2026-01-17 19:12:05 INFO  [AddRemovePage] - One delete button removed
+2026-01-17 19:12:33 INFO  [BasicAuthPage] - Navigated with: admin/admin
+2026-01-17 19:12:42 INFO  [BasicAuthPage] - Navigated with: wrong/admin
+2026-01-17 19:12:50 INFO  [BasicAuthPage] - Navigated with: admin/wrong
+2026-01-17 19:12:58 INFO  [BasicAuthPage] - Navigated with: user/pass
+2026-01-17 19:13:05 ERROR [BrokenImagePage] - Broken image foundhttps://the-internet.herokuapp.com/asdf.jpg
+2026-01-17 19:13:05 ERROR [BrokenImagePage] - Broken image foundhttps://the-internet.herokuapp.com/asdf.jpg
+2026-01-17 19:13:13 INFO  [CheckBoxPage] - checkbox selected
+2026-01-17 19:13:27 INFO  [ContextMenuPage] - Right click Performed
+2026-01-17 19:13:27 INFO  [ContextMenuPage] - Message Received: You selected a context menu
+2026-01-17 22:50:18 INFO  [FloatingMenuPage] - Page scrolled
+2026-01-17 22:57:23 INFO  [FloatingMenuPage] - Page scrolled
+2026-01-17 22:59:35 INFO  [FloatingMenuPage] - Page scrolled
+2026-01-17 22:59:36 INFO  [FloatingMenuPage] - Floating menu displayed: true
+2026-01-17 22:59:36 INFO  [FloatingMenuPage] - Page scrolled
+2026-01-17 22:59:36 INFO  [FloatingMenuPage] - Floating menu displayed: true
+2026-01-18 01:05:18 INFO  [HorizontalSliderPage] - Slider moved to: 3.5
+2026-01-18 01:07:04 INFO  [HorizontalSliderPage] - Slider moved using Actions to: 3.5
+2026-01-18 16:04:16 INFO  [ABTestingPage] - Heading Text: A/B Test Variation 1
+2026-01-18 16:06:18 INFO  [ABTestingPage] - Heading Text: A/B Test Variation 1
+2026-01-18 16:13:07 INFO  [ABTestingPage] - Heading Text: A/B Test Control
+2026-01-18 17:00:20 INFO  [ABTestingPage] - Heading Text: A/B Test Variation 1
+2026-01-18 17:00:26 INFO  [AddRemovePage] - Add button clicked
+2026-01-18 17:00:26 INFO  [AddRemovePage] - Add button clicked
+2026-01-18 17:00:26 INFO  [AddRemovePage] - Add button clicked
+2026-01-18 17:00:26 INFO  [AddRemovePage] - One delete button removed
+2026-01-18 17:00:26 INFO  [AddRemovePage] - One delete button removed
+2026-01-18 17:00:26 INFO  [AddRemovePage] - One delete button removed
+2026-01-18 17:00:38 INFO  [BasicAuthPage] - Navigated with: admin/admin
+2026-01-18 17:00:44 INFO  [BasicAuthPage] - Navigated with: wrong/admin
+2026-01-18 17:00:50 INFO  [BasicAuthPage] - Navigated with: admin/wrong
+2026-01-18 17:00:57 INFO  [BasicAuthPage] - Navigated with: user/pass
+2026-01-18 17:01:03 ERROR [BrokenImagePage] - Broken image foundhttps://the-internet.herokuapp.com/asdf.jpg
+2026-01-18 17:01:03 ERROR [BrokenImagePage] - Broken image foundhttps://the-internet.herokuapp.com/asdf.jpg
+2026-01-18 17:01:09 INFO  [CheckBoxPage] - checkbox selected
+2026-01-18 17:01:14 INFO  [ContextMenuPage] - Right click Performed
+2026-01-18 17:01:14 INFO  [ContextMenuPage] - Message Received: You selected a context menu
+2026-01-18 17:01:26 INFO  [DropDownPage] - Selected: Option 1
+2026-01-18 17:01:26 INFO  [DropDownPage] - current selected option: Option 1
+2026-01-18 17:01:26 INFO  [DropDownPage] - Selected: Option 2
+2026-01-18 17:01:27 INFO  [DropDownPage] - current selected option: Option 2
+2026-01-18 17:01:33 INFO  [DynamicControlPage] - Remove button is clicked
+2026-01-18 17:01:42 INFO  [DynamicControlPage] - Add button is clicked
+2026-01-18 17:01:45 INFO  [DynamicControlPage] - Clicked on Enabled button
+2026-01-18 17:01:49 INFO  [DynamicControlPage] - Clicked on Disabled Button
+2026-01-18 17:01:58 INFO  [DynamicLoadingPage] - Start button clicked
+2026-01-18 17:02:03 INFO  [DynamicLoadingPage] - 'Hello World!' text is visible
+2026-01-18 17:02:13 INFO  [EntryAdPage] - Modal popup is visible
+2026-01-18 17:02:13 INFO  [EntryAdPage] - Modal popup closed
+2026-01-18 17:02:56 INFO  [FloatingMenuPage] - Page scrolled
+2026-01-18 17:02:56 INFO  [FloatingMenuPage] - Floating menu displayed: true
+2026-01-18 17:02:56 INFO  [FloatingMenuPage] - Page scrolled
+2026-01-18 17:02:57 INFO  [FloatingMenuPage] - Floating menu displayed: true
+2026-01-18 19:14:13 INFO  [ABTestingPage] - Heading Text: A/B Test Control
+2026-01-18 19:14:19 INFO  [AddRemovePage] - Add button clicked
+2026-01-18 19:14:19 INFO  [AddRemovePage] - Add button clicked
+2026-01-18 19:14:19 INFO  [AddRemovePage] - Add button clicked
+2026-01-18 19:14:19 INFO  [AddRemovePage] - One delete button removed
+2026-01-18 19:14:19 INFO  [AddRemovePage] - One delete button removed
+2026-01-18 19:14:19 INFO  [AddRemovePage] - One delete button removed
+2026-01-18 19:14:33 INFO  [BasicAuthPage] - Navigated with: admin/admin
+2026-01-18 19:14:43 INFO  [BasicAuthPage] - Navigated with: wrong/admin
+2026-01-18 19:14:51 INFO  [BasicAuthPage] - Navigated with: admin/wrong
+2026-01-18 19:14:58 INFO  [BasicAuthPage] - Navigated with: user/pass
+2026-01-18 19:15:05 ERROR [BrokenImagePage] - Broken image foundhttps://the-internet.herokuapp.com/asdf.jpg
+2026-01-18 19:15:05 ERROR [BrokenImagePage] - Broken image foundhttps://the-internet.herokuapp.com/asdf.jpg
+2026-01-18 19:15:11 INFO  [CheckBoxPage] - checkbox selected
+2026-01-18 19:15:17 INFO  [ContextMenuPage] - Right click Performed
+2026-01-18 19:15:17 INFO  [ContextMenuPage] - Message Received: You selected a context menu
+2026-01-18 19:15:30 INFO  [DropDownPage] - Selected: Option 1
+2026-01-18 19:15:30 INFO  [DropDownPage] - current selected option: Option 1
+2026-01-18 19:15:30 INFO  [DropDownPage] - Selected: Option 2
+2026-01-18 19:15:30 INFO  [DropDownPage] - current selected option: Option 2
+2026-01-18 19:15:36 INFO  [DynamicControlPage] - Remove button is clicked
+2026-01-18 19:15:45 INFO  [DynamicControlPage] - Add button is clicked
+2026-01-18 19:15:48 INFO  [DynamicControlPage] - Clicked on Enabled button
+2026-01-18 19:15:52 INFO  [DynamicControlPage] - Clicked on Disabled Button
+2026-01-18 19:17:10 INFO  [DynamicLoadingPage] - Start button clicked
+2026-01-18 19:17:16 INFO  [DynamicLoadingPage] - 'Hello World!' text is visible
+2026-01-18 19:17:41 INFO  [EntryAdPage] - Modal popup is visible
+2026-01-18 19:17:41 INFO  [EntryAdPage] - Modal popup closed
+2026-01-18 19:19:03 INFO  [FloatingMenuPage] - Page scrolled
+2026-01-18 19:19:03 INFO  [FloatingMenuPage] - Floating menu displayed: true
+2026-01-18 19:19:03 INFO  [FloatingMenuPage] - Page scrolled
+2026-01-18 19:19:03 INFO  [FloatingMenuPage] - Floating menu displayed: true
+2026-01-18 19:43:26 INFO  [ABTestingPage] - Heading Text: A/B Test Variation 1
+2026-01-18 19:43:26 ERROR [ScreenshotListener] - Test Failed: verifyHeadingText
+2026-01-18 20:36:58 INFO  [ABTestingPage] - Heading Text: A/B Test Variation 1
+2026-01-18 20:36:58 ERROR [ScreenshotListener] - Test Failed: verifyHeadingText
+2026-01-18 21:34:16 INFO  [ABTestingPage] - Heading Text: A/B Test Control
+2026-01-18 21:35:36 INFO  [ABTestingPage] - Heading Text: A/B Test Control
+2026-01-18 21:35:47 INFO  [AddRemovePage] - Add button clicked
+2026-01-18 21:35:47 INFO  [AddRemovePage] - Add button clicked
+2026-01-18 21:35:47 INFO  [AddRemovePage] - Add button clicked
+2026-01-18 21:35:47 INFO  [AddRemovePage] - One delete button removed
+2026-01-18 21:35:47 INFO  [AddRemovePage] - One delete button removed
+2026-01-18 21:35:47 INFO  [AddRemovePage] - One delete button removed
+2026-01-18 21:36:04 INFO  [BasicAuthPage] - Navigated with: admin/admin
+2026-01-18 21:36:47 INFO  [BasicAuthPage] - Navigated with: wrong/admin
+2026-01-18 21:36:54 INFO  [BasicAuthPage] - Navigated with: admin/wrong
+2026-01-18 21:37:03 INFO  [BasicAuthPage] - Navigated with: user/pass
+2026-01-18 21:37:12 ERROR [BrokenImagePage] - Broken image foundhttps://the-internet.herokuapp.com/asdf.jpg
+2026-01-18 21:37:12 ERROR [BrokenImagePage] - Broken image foundhttps://the-internet.herokuapp.com/asdf.jpg
+2026-01-18 21:37:20 INFO  [CheckBoxPage] - checkbox selected
+2026-01-18 21:37:34 INFO  [ContextMenuPage] - Right click Performed
+2026-01-18 21:37:34 INFO  [ContextMenuPage] - Message Received: You selected a context menu
+2026-01-18 21:38:15 INFO  [DropDownPage] - Selected: Option 1
+2026-01-18 21:38:15 INFO  [DropDownPage] - current selected option: Option 1
+2026-01-18 21:38:15 INFO  [DropDownPage] - Selected: Option 2
+2026-01-18 21:38:15 INFO  [DropDownPage] - current selected option: Option 2
+2026-01-18 21:38:42 INFO  [DynamicControlPage] - Remove button is clicked
+2026-01-18 21:38:51 INFO  [DynamicControlPage] - Add button is clicked
+2026-01-18 21:38:54 INFO  [DynamicControlPage] - Clicked on Enabled button
+2026-01-18 21:38:57 INFO  [DynamicControlPage] - Clicked on Disabled Button
+2026-01-18 21:39:09 INFO  [DynamicLoadingPage] - Start button clicked
+2026-01-18 21:39:15 INFO  [DynamicLoadingPage] - 'Hello World!' text is visible
+2026-01-18 21:39:42 INFO  [EntryAdPage] - Modal popup is visible
+2026-01-18 21:39:42 INFO  [EntryAdPage] - Modal popup closed
+2026-01-18 21:40:48 INFO  [FloatingMenuPage] - Page scrolled
+2026-01-18 21:40:48 INFO  [FloatingMenuPage] - Floating menu displayed: true
+2026-01-18 21:40:48 INFO  [FloatingMenuPage] - Page scrolled
+2026-01-18 21:40:48 INFO  [FloatingMenuPage] - Floating menu displayed: true
+2026-01-19 10:32:45 INFO  [ABTestingPage] - Heading Text: A/B Test Control
+2026-01-19 10:32:52 INFO  [AddRemovePage] - Add button clicked
+2026-01-19 10:32:52 INFO  [AddRemovePage] - Add button clicked
+2026-01-19 10:32:52 INFO  [AddRemovePage] - Add button clicked
+2026-01-19 10:32:52 INFO  [AddRemovePage] - One delete button removed
+2026-01-19 10:32:52 INFO  [AddRemovePage] - One delete button removed
+2026-01-19 10:32:52 INFO  [AddRemovePage] - One delete button removed
+2026-01-19 10:33:06 INFO  [BasicAuthPage] - Navigated with: admin/admin
+2026-01-19 10:33:12 INFO  [BasicAuthPage] - Navigated with: wrong/admin
+2026-01-19 10:33:19 INFO  [BasicAuthPage] - Navigated with: admin/wrong
+2026-01-19 10:33:25 INFO  [BasicAuthPage] - Navigated with: user/pass
+2026-01-19 10:33:32 ERROR [BrokenImagePage] - Broken image foundhttps://the-internet.herokuapp.com/asdf.jpg
+2026-01-19 10:33:32 ERROR [BrokenImagePage] - Broken image foundhttps://the-internet.herokuapp.com/asdf.jpg
+2026-01-19 10:33:38 INFO  [CheckBoxPage] - checkbox selected
+2026-01-19 10:33:44 INFO  [ContextMenuPage] - Right click Performed
+2026-01-19 10:33:44 INFO  [ContextMenuPage] - Message Received: You selected a context menu
+2026-01-19 10:33:59 INFO  [DropDownPage] - Selected: Option 1
+2026-01-19 10:33:59 INFO  [DropDownPage] - current selected option: Option 1
+2026-01-19 10:33:59 INFO  [DropDownPage] - Selected: Option 2
+2026-01-19 10:33:59 INFO  [DropDownPage] - current selected option: Option 2
+2026-01-19 10:34:04 INFO  [DynamicControlPage] - Remove button is clicked
+2026-01-19 10:34:13 INFO  [DynamicControlPage] - Add button is clicked
+2026-01-19 10:34:17 INFO  [DynamicControlPage] - Clicked on Enabled button
+2026-01-19 10:34:20 INFO  [DynamicControlPage] - Clicked on Disabled Button
+2026-01-19 10:34:30 INFO  [DynamicLoadingPage] - Start button clicked
+2026-01-19 10:34:35 INFO  [DynamicLoadingPage] - 'Hello World!' text is visible
+2026-01-19 10:34:44 INFO  [EntryAdPage] - Modal popup is visible
+2026-01-19 10:34:44 INFO  [EntryAdPage] - Modal popup closed
+2026-01-19 10:35:26 INFO  [FloatingMenuPage] - Page scrolled
+2026-01-19 10:35:26 INFO  [FloatingMenuPage] - Floating menu displayed: true
+2026-01-19 10:35:26 INFO  [FloatingMenuPage] - Page scrolled
+2026-01-19 10:35:26 INFO  [FloatingMenuPage] - Floating menu displayed: true
+2026-01-19 11:20:11 INFO  [ABTestingPage] - Heading Text: A/B Test Control
+2026-01-19 11:27:00 INFO  [ABTestingPage] - Heading Text: A/B Test Control
+2026-01-19 17:00:43 INFO  [ABTestingPage] - Heading Text: A/B Test Control
+2026-01-19 17:00:56 INFO  [AddRemovePage] - Add button clicked
+2026-01-19 17:00:56 INFO  [AddRemovePage] - Add button clicked
+2026-01-19 17:00:56 INFO  [AddRemovePage] - Add button clicked
+2026-01-19 17:00:57 INFO  [AddRemovePage] - One delete button removed
+2026-01-19 17:00:57 INFO  [AddRemovePage] - One delete button removed
+2026-01-19 17:00:57 INFO  [AddRemovePage] - One delete button removed
+2026-01-19 17:01:10 INFO  [BasicAuthPage] - Navigated with: admin/admin
+2026-01-19 17:01:17 INFO  [BasicAuthPage] - Navigated with: wrong/admin
+2026-01-19 17:01:23 INFO  [BasicAuthPage] - Navigated with: admin/wrong
+2026-01-19 17:01:30 INFO  [BasicAuthPage] - Navigated with: user/pass
+2026-01-19 17:01:39 ERROR [BrokenImagePage] - Broken image foundhttps://the-internet.herokuapp.com/asdf.jpg
+2026-01-19 17:01:39 ERROR [BrokenImagePage] - Broken image foundhttps://the-internet.herokuapp.com/asdf.jpg
+2026-01-19 17:01:45 INFO  [CheckBoxPage] - checkbox selected
+2026-01-19 17:02:15 INFO  [ContextMenuPage] - Right click Performed
+2026-01-19 17:02:15 INFO  [ContextMenuPage] - Message Received: You selected a context menu
+2026-01-19 17:02:32 INFO  [DropDownPage] - Selected: Option 1
+2026-01-19 17:02:32 INFO  [DropDownPage] - current selected option: Option 1
+2026-01-19 17:02:32 INFO  [DropDownPage] - Selected: Option 2
+2026-01-19 17:02:32 INFO  [DropDownPage] - current selected option: Option 2
+2026-01-19 17:02:38 INFO  [DynamicControlPage] - Remove button is clicked
+2026-01-19 17:02:48 INFO  [DynamicControlPage] - Add button is clicked
+2026-01-19 17:02:51 INFO  [DynamicControlPage] - Clicked on Enabled button
+2026-01-19 17:02:54 INFO  [DynamicControlPage] - Clicked on Disabled Button
+2026-01-19 17:03:04 INFO  [DynamicLoadingPage] - Start button clicked
+2026-01-19 17:03:09 INFO  [DynamicLoadingPage] - 'Hello World!' text is visible
+2026-01-19 17:03:19 INFO  [EntryAdPage] - Modal popup is visible
+2026-01-19 17:03:19 INFO  [EntryAdPage] - Modal popup closed
+2026-01-19 17:04:34 INFO  [FloatingMenuPage] - Page scrolled
+2026-01-19 17:04:34 INFO  [FloatingMenuPage] - Floating menu displayed: true
+2026-01-19 17:04:34 INFO  [FloatingMenuPage] - Page scrolled
+2026-01-19 17:04:34 INFO  [FloatingMenuPage] - Floating menu displayed: true
+2026-01-19 18:13:04 INFO  [ABTestingPage] - Heading Text: A/B Test Variation 1
+2026-01-19 18:13:18 INFO  [AddRemovePage] - Add button clicked
+2026-01-19 18:13:18 INFO  [AddRemovePage] - Add button clicked
+2026-01-19 18:13:18 INFO  [AddRemovePage] - Add button clicked
+2026-01-19 18:13:18 INFO  [AddRemovePage] - One delete button removed
+2026-01-19 18:13:18 INFO  [AddRemovePage] - One delete button removed
+2026-01-19 18:13:19 INFO  [AddRemovePage] - One delete button removed
+2026-01-19 18:13:38 INFO  [BasicAuthPage] - Navigated with: admin/admin
+2026-01-19 18:13:50 INFO  [BasicAuthPage] - Navigated with: wrong/admin
+2026-01-19 18:13:57 INFO  [BasicAuthPage] - Navigated with: admin/wrong
+2026-01-19 18:14:05 INFO  [BasicAuthPage] - Navigated with: user/pass
+2026-01-19 18:14:18 ERROR [BrokenImagePage] - Broken image foundhttps://the-internet.herokuapp.com/asdf.jpg
+2026-01-19 18:14:18 ERROR [BrokenImagePage] - Broken image foundhttps://the-internet.herokuapp.com/asdf.jpg
+2026-01-19 18:14:51 INFO  [CheckBoxPage] - checkbox selected
+2026-01-19 18:14:58 INFO  [ContextMenuPage] - Right click Performed
+2026-01-19 18:14:58 INFO  [ContextMenuPage] - Message Received: You selected a context menu
+2026-01-19 18:15:13 INFO  [DropDownPage] - Selected: Option 1
+2026-01-19 18:15:13 INFO  [DropDownPage] - current selected option: Option 1
+2026-01-19 18:15:13 INFO  [DropDownPage] - Selected: Option 2
+2026-01-19 18:15:13 INFO  [DropDownPage] - current selected option: Option 2
+2026-01-19 18:15:38 INFO  [DynamicControlPage] - Remove button is clicked
+2026-01-19 18:15:47 INFO  [DynamicControlPage] - Add button is clicked
+2026-01-19 18:15:50 INFO  [DynamicControlPage] - Clicked on Enabled button
+2026-01-19 18:15:54 INFO  [DynamicControlPage] - Clicked on Disabled Button
+2026-01-19 18:16:14 INFO  [EntryAdPage] - Modal popup is visible
+2026-01-19 18:16:14 INFO  [EntryAdPage] - Modal popup closed
+2026-01-19 18:18:20 INFO  [FloatingMenuPage] - Page scrolled
+2026-01-19 18:18:20 INFO  [FloatingMenuPage] - Floating menu displayed: true
+2026-01-19 18:18:20 INFO  [FloatingMenuPage] - Page scrolled
+2026-01-19 18:18:20 INFO  [FloatingMenuPage] - Floating menu displayed: true
+2026-01-19 18:26:46 INFO  [ABTestingPage] - Heading Text: A/B Test Variation 1
+2026-01-19 18:42:21 INFO  [ABTestingPage] - Heading Text: A/B Test Variation 1
+2026-01-19 18:42:37 INFO  [AddRemovePage] - Add button clicked
+2026-01-19 18:42:37 INFO  [AddRemovePage] - Add button clicked
+2026-01-19 18:42:37 INFO  [AddRemovePage] - Add button clicked
+2026-01-19 18:42:37 INFO  [AddRemovePage] - One delete button removed
+2026-01-19 18:42:38 INFO  [AddRemovePage] - One delete button removed
+2026-01-19 18:42:38 INFO  [AddRemovePage] - One delete button removed
+2026-01-19 18:43:06 INFO  [BasicAuthPage] - Navigated with: admin/admin
+2026-01-19 18:43:14 INFO  [BasicAuthPage] - Navigated with: wrong/admin
+2026-01-19 18:43:28 INFO  [BasicAuthPage] - Navigated with: admin/wrong
+2026-01-19 18:43:36 INFO  [BasicAuthPage] - Navigated with: user/pass
+2026-01-19 18:43:51 ERROR [BrokenImagePage] - Broken image foundhttps://the-internet.herokuapp.com/asdf.jpg
+2026-01-19 18:43:51 ERROR [BrokenImagePage] - Broken image foundhttps://the-internet.herokuapp.com/asdf.jpg
+2026-01-19 18:44:17 INFO  [CheckBoxPage] - checkbox selected
+2026-01-19 18:44:41 INFO  [ContextMenuPage] - Right click Performed
+2026-01-19 18:44:41 INFO  [ContextMenuPage] - Message Received: You selected a context menu
+2026-01-19 18:45:33 INFO  [DropDownPage] - Selected: Option 1
+2026-01-19 18:45:34 INFO  [DropDownPage] - current selected option: Option 1
+2026-01-19 18:45:34 INFO  [DropDownPage] - Selected: Option 2
+2026-01-19 18:45:34 INFO  [DropDownPage] - current selected option: Option 2
+2026-01-19 18:46:09 INFO  [DynamicLoadingPage] - Start button clicked
+2026-01-19 18:46:14 INFO  [DynamicLoadingPage] - 'Hello World!' text is visible
+2026-01-19 18:46:25 INFO  [EntryAdPage] - Modal popup is visible
+2026-01-19 18:46:25 INFO  [EntryAdPage] - Modal popup closed
+2026-01-19 18:47:53 INFO  [FloatingMenuPage] - Page scrolled
+2026-01-19 18:47:53 INFO  [FloatingMenuPage] - Floating menu displayed: true
+2026-01-19 18:47:53 INFO  [FloatingMenuPage] - Page scrolled
+2026-01-19 18:47:53 INFO  [FloatingMenuPage] - Floating menu displayed: true
+2026-01-21 18:44:12 INFO  [ABTestingPage] - Heading Text: A/B Test Control
+2026-01-21 18:44:24 INFO  [AddRemovePage] - Add button clicked
+2026-01-21 18:44:24 INFO  [AddRemovePage] - Add button clicked
+2026-01-21 18:44:24 INFO  [AddRemovePage] - Add button clicked
+2026-01-21 18:44:24 INFO  [AddRemovePage] - One delete button removed
+2026-01-21 18:44:24 INFO  [AddRemovePage] - One delete button removed
+2026-01-21 18:44:24 INFO  [AddRemovePage] - One delete button removed
+2026-01-21 18:44:47 INFO  [BasicAuthPage] - Navigated with: admin/admin
+2026-01-21 18:44:54 INFO  [BasicAuthPage] - Navigated with: wrong/admin
+2026-01-21 18:45:01 INFO  [BasicAuthPage] - Navigated with: admin/wrong
+2026-01-21 18:45:09 INFO  [BasicAuthPage] - Navigated with: user/pass
+2026-01-21 18:45:21 ERROR [BrokenImagePage] - Broken image foundhttps://the-internet.herokuapp.com/asdf.jpg
+2026-01-21 18:45:21 ERROR [BrokenImagePage] - Broken image foundhttps://the-internet.herokuapp.com/asdf.jpg
+2026-01-21 18:45:36 INFO  [CheckBoxPage] - checkbox selected
+2026-01-21 18:45:48 INFO  [ContextMenuPage] - Right click Performed
+2026-01-21 18:45:48 INFO  [ContextMenuPage] - Message Received: You selected a context menu
+2026-01-21 18:46:01 INFO  [DropDownPage] - Selected: Option 1
+2026-01-21 18:46:01 INFO  [DropDownPage] - current selected option: Option 1
+2026-01-21 18:46:01 INFO  [DropDownPage] - Selected: Option 2
+2026-01-21 18:46:01 INFO  [DropDownPage] - current selected option: Option 2
+2026-01-21 18:46:13 INFO  [DynamicControlPage] - Remove button is clicked
+2026-01-21 18:46:22 INFO  [DynamicControlPage] - Add button is clicked
+2026-01-21 18:46:25 INFO  [DynamicControlPage] - Clicked on Enabled button
+2026-01-21 18:46:29 INFO  [DynamicControlPage] - Clicked on Disabled Button
+2026-01-21 18:46:38 INFO  [DynamicLoadingPage] - Start button clicked
+2026-01-21 18:46:44 INFO  [DynamicLoadingPage] - 'Hello World!' text is visible
+2026-01-21 18:46:53 INFO  [EntryAdPage] - Modal popup is visible
+2026-01-21 18:46:53 INFO  [EntryAdPage] - Modal popup closed
+2026-01-21 18:48:10 INFO  [FloatingMenuPage] - Page scrolled
+2026-01-21 18:48:10 INFO  [FloatingMenuPage] - Floating menu displayed: true
+2026-01-21 18:48:10 INFO  [FloatingMenuPage] - Page scrolled
+2026-01-21 18:48:10 INFO  [FloatingMenuPage] - Floating menu displayed: true
+2026-01-27 15:18:30 INFO  [ABTestingPage] - Heading Text: A/B Test Control
+2026-01-27 15:18:49 INFO  [AddRemovePage] - Add button clicked
+2026-01-27 15:18:49 INFO  [AddRemovePage] - Add button clicked
+2026-01-27 15:18:50 INFO  [AddRemovePage] - Add button clicked
+2026-01-27 15:18:50 INFO  [AddRemovePage] - One delete button removed
+2026-01-27 15:18:50 INFO  [AddRemovePage] - One delete button removed
+2026-01-27 15:18:50 INFO  [AddRemovePage] - One delete button removed
+2026-01-27 15:19:16 INFO  [BasicAuthPage] - Navigated with: admin/admin
+2026-01-27 15:19:27 INFO  [BasicAuthPage] - Navigated with: wrong/admin
+2026-01-27 15:19:38 INFO  [BasicAuthPage] - Navigated with: admin/wrong
+2026-01-27 15:19:48 INFO  [BasicAuthPage] - Navigated with: user/pass
+2026-01-27 15:20:07 ERROR [BrokenImagePage] - Broken image foundhttps://the-internet.herokuapp.com/asdf.jpg
+2026-01-27 15:20:08 ERROR [BrokenImagePage] - Broken image foundhttps://the-internet.herokuapp.com/asdf.jpg
+2026-01-27 15:20:26 INFO  [CheckBoxPage] - checkbox selected
+2026-01-27 15:20:44 INFO  [ContextMenuPage] - Right click Performed
+2026-01-27 15:20:44 INFO  [ContextMenuPage] - Message Received: You selected a context menu
+2026-01-27 15:21:03 INFO  [DropDownPage] - Selected: Option 1
+2026-01-27 15:21:03 INFO  [DropDownPage] - current selected option: Option 1
+2026-01-27 15:21:03 INFO  [DropDownPage] - Selected: Option 2
+2026-01-27 15:21:03 INFO  [DropDownPage] - current selected option: Option 2
+2026-01-27 15:21:24 INFO  [DynamicControlPage] - Remove button is clicked
+2026-01-27 15:21:34 INFO  [DynamicControlPage] - Add button is clicked
+2026-01-27 15:21:37 INFO  [DynamicControlPage] - Clicked on Enabled button
+2026-01-27 15:21:40 INFO  [DynamicControlPage] - Clicked on Disabled Button
+2026-01-27 15:21:53 INFO  [DynamicLoadingPage] - Start button clicked
+2026-01-27 15:21:59 INFO  [DynamicLoadingPage] - 'Hello World!' text is visible
+2026-01-27 15:32:14 INFO  [ABTestingPage] - Heading Text: A/B Test Variation 1
+2026-01-27 15:32:35 INFO  [AddRemovePage] - Add button clicked
+2026-01-27 15:32:35 INFO  [AddRemovePage] - Add button clicked
+2026-01-27 15:32:36 INFO  [AddRemovePage] - Add button clicked
+2026-01-27 15:32:36 INFO  [AddRemovePage] - One delete button removed
+2026-01-27 15:32:36 INFO  [AddRemovePage] - One delete button removed
+2026-01-27 15:32:36 INFO  [AddRemovePage] - One delete button removed
+2026-01-27 15:33:02 INFO  [BasicAuthPage] - Navigated with: admin/admin
+2026-01-27 15:33:14 INFO  [BasicAuthPage] - Navigated with: wrong/admin
+2026-01-27 15:33:23 INFO  [BasicAuthPage] - Navigated with: admin/wrong
+2026-01-27 15:33:33 INFO  [BasicAuthPage] - Navigated with: user/pass
+2026-01-27 15:33:50 ERROR [BrokenImagePage] - Broken image foundhttps://the-internet.herokuapp.com/asdf.jpg
+2026-01-27 15:33:50 ERROR [BrokenImagePage] - Broken image foundhttps://the-internet.herokuapp.com/asdf.jpg
+2026-01-27 15:34:09 INFO  [CheckBoxPage] - checkbox selected
+2026-01-27 15:34:31 INFO  [ContextMenuPage] - Right click Performed
+2026-01-27 15:34:31 INFO  [ContextMenuPage] - Message Received: You selected a context menu
+2026-01-27 15:34:49 INFO  [DropDownPage] - Selected: Option 1
+2026-01-27 15:34:49 INFO  [DropDownPage] - current selected option: Option 1
+2026-01-27 15:34:49 INFO  [DropDownPage] - Selected: Option 2
+2026-01-27 15:34:50 INFO  [DropDownPage] - current selected option: Option 2
+2026-01-27 15:35:07 INFO  [DynamicControlPage] - Remove button is clicked
+2026-01-27 15:35:17 INFO  [DynamicControlPage] - Add button is clicked
+2026-01-27 15:35:20 INFO  [DynamicControlPage] - Clicked on Enabled button
+2026-01-27 15:35:24 INFO  [DynamicControlPage] - Clicked on Disabled Button
+2026-01-27 15:35:37 INFO  [DynamicLoadingPage] - Start button clicked
+2026-01-27 15:35:42 INFO  [DynamicLoadingPage] - 'Hello World!' text is visible
+2026-01-27 15:35:51 INFO  [EntryAdPage] - Modal popup is visible
+2026-01-27 15:35:52 INFO  [EntryAdPage] - Modal popup closed
+2026-01-27 15:36:50 INFO  [FloatingMenuPage] - Page scrolled
+2026-01-27 15:36:50 INFO  [FloatingMenuPage] - Floating menu displayed: true
+2026-01-27 15:36:50 INFO  [FloatingMenuPage] - Page scrolled
+2026-01-27 15:36:50 INFO  [FloatingMenuPage] - Floating menu displayed: true
+2026-01-27 19:08:52 INFO  [DynamicControlPage] - Remove button is clicked
+2026-01-27 19:09:15 INFO  [DynamicControlPage] - Add button is clicked
+2026-01-27 19:09:19 INFO  [DynamicControlPage] - Clicked on Enabled button
+2026-01-27 19:09:23 INFO  [DynamicControlPage] - Clicked on Disabled Button
+2026-01-27 19:10:06 INFO  [ABTestingPage] - Heading Text: A/B Test Control
+2026-01-27 19:10:28 INFO  [AddRemovePage] - Add button clicked
+2026-01-27 19:10:28 INFO  [AddRemovePage] - Add button clicked
+2026-01-27 19:10:28 INFO  [AddRemovePage] - Add button clicked
+2026-01-27 19:10:29 INFO  [AddRemovePage] - One delete button removed
+2026-01-27 19:10:29 INFO  [AddRemovePage] - One delete button removed
+2026-01-27 19:10:29 INFO  [AddRemovePage] - One delete button removed
+2026-01-27 19:11:14 INFO  [BasicAuthPage] - Navigated with: admin/admin
+2026-01-27 19:11:30 INFO  [BasicAuthPage] - Navigated with: wrong/admin
+2026-01-27 19:11:43 INFO  [BasicAuthPage] - Navigated with: admin/wrong
+2026-01-27 19:11:57 INFO  [BasicAuthPage] - Navigated with: user/pass
+2026-01-27 19:12:22 ERROR [BrokenImagePage] - Broken image foundhttps://the-internet.herokuapp.com/asdf.jpg
+2026-01-27 19:12:22 ERROR [BrokenImagePage] - Broken image foundhttps://the-internet.herokuapp.com/asdf.jpg
+2026-01-27 19:12:46 INFO  [CheckBoxPage] - checkbox selected
+2026-01-27 19:13:12 INFO  [ContextMenuPage] - Right click Performed
+2026-01-27 19:13:12 INFO  [ContextMenuPage] - Message Received: You selected a context menu
+2026-01-27 19:13:40 INFO  [DropDownPage] - Selected: Option 1
+2026-01-27 19:13:40 INFO  [DropDownPage] - current selected option: Option 1
+2026-01-27 19:13:41 INFO  [DropDownPage] - Selected: Option 2
+2026-01-27 19:13:42 INFO  [DropDownPage] - current selected option: Option 2
+2026-01-27 19:14:08 INFO  [DynamicControlPage] - Remove button is clicked
+2026-01-27 19:14:32 INFO  [DynamicControlPage] - Add button is clicked
+2026-01-27 19:14:36 INFO  [DynamicControlPage] - Clicked on Enabled button
+2026-01-27 19:14:40 INFO  [DynamicControlPage] - Clicked on Disabled Button
+2026-01-27 19:14:57 INFO  [DynamicLoadingPage] - Start button clicked
+2026-01-27 19:15:02 INFO  [DynamicLoadingPage] - 'Hello World!' text is visible
+2026-01-27 19:15:15 INFO  [EntryAdPage] - Modal popup is visible
+2026-01-27 19:15:15 INFO  [EntryAdPage] - Modal popup closed
+2026-01-27 19:16:26 INFO  [FloatingMenuPage] - Page scrolled
+2026-01-27 19:16:26 INFO  [FloatingMenuPage] - Floating menu displayed: true
+2026-01-27 19:16:26 INFO  [FloatingMenuPage] - Page scrolled
+2026-01-27 19:16:26 INFO  [FloatingMenuPage] - Floating menu displayed: true
+2026-01-27 19:24:27 INFO  [DynamicControlPage] - Remove button is clicked
+2026-01-27 19:24:51 INFO  [DynamicControlPage] - Add button is clicked
+2026-01-27 19:24:54 INFO  [DynamicControlPage] - Clicked on Enabled button
+2026-01-27 19:24:58 INFO  [DynamicControlPage] - Clicked on Disabled Button
+2026-01-27 19:27:39 INFO  [DynamicLoadingPage] - Start button clicked
+2026-01-27 19:27:44 INFO  [DynamicLoadingPage] - 'Hello World!' text is visible
